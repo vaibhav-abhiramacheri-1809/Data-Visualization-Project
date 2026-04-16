@@ -1,0 +1,7 @@
+﻿technology,lcoe_usd_per_mwh,capacity_factor_percent,lifetime_years,value_index,source_lcoe,source_capacity_factor,source_lifetime
+Nuclear,192.5,92.7,70,33.73,Lazard_LCOE_v17,EIA_2023,NRC
+Coal,117,48.8,45,18.78,Lazard_LCOE_v17,EIA_2023,EIA
+Natural gas (CC),70,57.2,30,24.51,Lazard_LCOE_v17,EIA_2023,EIA
+Hydro,92,39.1,80,34,Lazard_LCOE_v17,EIA_2023,IRENA
+Onshore wind,50.5,34.8,25,17.23,Lazard_LCOE_v17,EIA_2023,IRENA
+Solar PV (utility),60,24,30,12,Lazard_LCOE_v17,EIA_2023,IRENA

@@ -1,0 +1,8 @@
+﻿plant,year,country,ines_level,primary_cause,deaths_short_term,deaths_long_term_est,notes
+Windscale,1957,UK,5,Design Flaw,0,0,Graphite air-cooling fire caused by inadequate design oversight
+Three Mile Island,1979,USA,5,Human Error,0,0,Partial core meltdown due to operator misinterpretation and instrumentation issues
+Chernobyl,1986,Ukraine,7,Human Error + Design Flaw,31,4000,Inadequate reactor design and illegal safety test led to steam explosion
+Tokaimura,1999,Japan,4,Human Error,2,0,Workers bypassed fuel handling safety steps causing criticality accident
+Fukushima Daiichi,2011,Japan,7,Natural Disaster + Management Failure,1,0,Tsunami flooded backup generators; seawall and placement decisions were insufficient
+Saint-Laurent A2,1980,France,4,Operator Error,0,0,Refueling error caused core heating incident
+Davis-Besse,2002,USA,3,Management Failure,0,0,Corrosion left 6-inch cavity in reactor head after ignored warnings

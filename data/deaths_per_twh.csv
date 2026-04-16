@@ -1,0 +1,9 @@
+﻿energy_source,deaths_per_twh,category
+Coal,24,Fossil
+Oil,18,Fossil
+Natural Gas,3,Fossil
+Biomass,4.6,Renewable
+Hydro,1.3,Renewable
+Solar (Rooftop),0.02,Renewable
+Wind,0.04,Renewable
+Nuclear,0.07,Nuclear

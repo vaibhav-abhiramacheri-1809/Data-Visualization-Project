@@ -1,0 +1,13 @@
+"Electricity generation, France, 2024",Value,Year,Units
+Coal,2038,2024,GWh
+Oil,7004,2024,GWh
+Natural gas,17711,2024,GWh
+Biofuels,7775,2024,GWh
+Waste,4452,2024,GWh
+Nuclear,380451,2024,GWh
+Hydropower,77461,2024,GWh
+Solar PV,23623,2024,GWh
+Wind,47245,2024,GWh
+Geothermal,128,2024,GWh
+Tide,458,2024,GWh
+Other sources,1159,2024,GWh

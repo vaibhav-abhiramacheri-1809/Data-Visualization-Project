@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="An interactive data story exploring nuclear energy and weapons through scrollytelling and 3D globe visualization">
+    <title>Nuclear: Power or Peril? - An Interactive Data Story</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/d3-geo-projection@4"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="globe-container">
+        <canvas id="globe-canvas"></canvas>
+        <svg id="globe-overlay"></svg>
+
+        <div id="title-overlay">
+            <svg id="title-svg" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+                <text x="700" y="220" text-anchor="middle" dominant-baseline="middle"
+                      class="title-main"
+                      fill="#e8e8e8"
+                      font-size="90"
+                      font-weight="700"
+                      font-family="Inter, sans-serif"
+                      letter-spacing="-2">
+                    Fission to Friction :
+                </text>
+
+                <text x="700" y="300" text-anchor="middle" dominant-baseline="middle"
+                      class="title-subtitle"
+                      fill="#a0a0a0"
+                      font-size="28"
+                      font-weight="400"
+                      font-family="Inter, sans-serif">
+                    the atom divided
+                </text>
+
+                <text x="700" y="380" text-anchor="middle" dominant-baseline="middle"
+                      class="title-scroll-hint"
+                      fill="#a0a0a0"
+                      font-size="18"
+                      font-weight="400"
+                      font-family="Inter, sans-serif">
+                    Scroll to begin ↓
+                </text>
+            </svg>
+        </div>
+    </div>
+
+    <div id="story-container"></div>
+
+    <div id="error-message" style="display: none;">
+        <div class="error-content">
+            <h3>Unable to load nuclear data</h3>
+            <p>Please refresh the page to try again.</p>
+            <button onclick="location.reload()">Refresh</button>
+        </div>
+    </div>
+
+    <button id="scroll-to-top" class="scroll-to-top-btn" aria-label="Scroll to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-sankey@0.12.3/dist/d3-sankey.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.9/dist/lenis.min.js"></script>
+    <script src="scripts/config.js"></script>
+
+    <script src="scripts/utils/errorHandling.js?v=2"></script>
+    <script src="scripts/utils/sectionLoader.js?v=2"></script>
+    <script src="scripts/utils/scriptLoader.js?v=2"></script>
+    <script src="scripts/utils/smoothScroll.js?v=2"></script>
+    <script src="scripts/utils/gsapAnimations.js?v=2"></script>
+    <script src="scripts/utils/vizLoader.js?v=1"></script>
+
+    <script src="scripts/classes/DataLoader.js"></script>
+    <script src="scripts/classes/GlobeComponent.js"></script>
+    <script src="scripts/classes/NuclearProliferationTimeline.js"></script>
+    <script src="scripts/classes/ScrollytellingEngine.js"></script>
+    <script src="scripts/classes/ParticlesBackground.js"></script>
+
+    <script src="scripts/main.js"></script>
+</body>
+
+</html>

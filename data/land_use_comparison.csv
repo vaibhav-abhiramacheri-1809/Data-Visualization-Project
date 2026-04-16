@@ -1,0 +1,7 @@
+energy_source,land_area_km2,power_output_mw,land_per_mw,color
+Coal,49.40,1000,0.04940,#555555
+Natural Gas,50.21,1000,0.05021,#999999
+Nuclear,51.44,1000,0.05144,#22c55e
+Solar PV,176.04,1000,0.17604,#fbbf24
+Wind,285.74,1000,0.28574,#06b6d4
+Hydro,1274.61,1000,1.27461,#3b82f6

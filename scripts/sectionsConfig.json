@@ -1,0 +1,246 @@
+{
+  "sections": [
+    {
+      "id": "discovery",
+      "name": "The Discovery",
+      "htmlFile": "section-discovery.html",
+      "jsFile": "section-discovery.js",
+      "moduleName": "SectionDiscovery",
+      "highlightCountry": "United States of America",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Discovery Timeline...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "energy-comparison",
+      "name": "The Power of the Pellet",
+      "htmlFile": "section-energy-comparison.html",
+      "jsFile": "section-energy-comparison.js",
+      "moduleName": "SectionEnergyComparison",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Energy Comparison...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "energy-comp-gen-against",
+      "name": "Limited Global Adoption",
+      "htmlFile": "section-nuclear-energy-against.html",
+      "jsFile": "section-nuclear-energy-against.js",
+      "moduleName": "SectionEnergyAgainst",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Energy Generation Comparison...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "energy-comp",
+      "name": "Energy Generation 2024",
+      "htmlFile": "section-energy-comp.html",
+      "jsFile": "section-energy-comp.js",
+      "moduleName": "SectionEnergyComp",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Energy Comparison...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "energy-orb-battle",
+      "name": "Production vs Consumption",
+      "htmlFile": "section-energy-orb-battle.html",
+      "jsFile": "section-energy-orb-battle.js",
+      "moduleName": "SectionEnergyOrbBattle",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Energy Battle...",
+      "themeColor": "var(--warn-amber)"
+    },
+    {
+      "id": "clean-energy",
+      "name": "Clean Energy Champion",
+      "htmlFile": "section-clean-energy.html",
+      "jsFile": "section-clean-energy.js",
+      "moduleName": "SectionCleanEnergy",
+      "highlightCountry": "France",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Clean Energy Data...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "nuclear-plants",
+      "name": "Infrastructure Failures",
+      "htmlFile": "section-nuclear-plants.html",
+      "jsFile": "section-nuclear-plants.js",
+      "moduleName": "SectionNuclearPlant",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Nuclear Plants...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "baseload",
+      "name": "Always-On Reliability",
+      "htmlFile": "section-baseload.html",
+      "jsFile": "section-baseload.js",
+      "moduleName": "SectionBaseload",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Baseload Analysis...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "nuclear-plants-thermal-waste",
+      "name": "Thermal Pollution",
+      "htmlFile": "section-nuclear-plants-thermal-waste.html",
+      "jsFile": "section-nuclear-plants-thermal-waste.js",
+      "moduleName": "SectionNuclearPlantThermalWaste",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Nuclear Plants Thermal Waste...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "land-use",
+      "name": "Small Footprint",
+      "htmlFile": "section-land-use.html",
+      "jsFile": "section-land-use.js",
+      "moduleName": "SectionLandUse",
+      "highlightCountry": "United States of America",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Land Use Comparison...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "nuclear-plants-worst-reactors",
+      "name": "Dangerous Reactors",
+      "htmlFile": "section-nuclear-plants-worst-reactors.html",
+      "jsFile": "section-nuclear-plants-worst-reactors.js",
+      "moduleName": "SectionNuclearPlantWorstReactors",
+      "highlightCountry": null,
+      "managesOwnHighlights": true,
+      "loadingMessage": "Loading Nuclear Plants Worst Reactors...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "safety-systems",
+      "name": "Modern Safety Systems",
+      "htmlFile": "section-safety-systems.html",
+      "jsFile": "section-safety-systems.js",
+      "moduleName": "SectionSafetySystems",
+      "highlightCountry": "United States of America",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Safety Systems...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "chernobyl-disaster",
+      "name": "Chernobyl Catastrophe",
+      "htmlFile": "section-chernobyl-disaster.html",
+      "jsFile": "section-chernobyl-disaster.js",
+      "moduleName": "SectionChernobylDisaster",
+      "highlightCountry": null,
+      "managesOwnHighlights": true,
+      "loadingMessage": "Loading Chernobyl Radiation...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "human-error",
+      "name": "Human Error",
+      "htmlFile": "section-human-error.html",
+      "jsFile": "section-human-error.js",
+      "moduleName": "SectionHumanError",
+      "highlightCountry": null,
+      "managesOwnHighlights": true,
+      "loadingMessage": "Loading Human Error...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "fukushima",
+      "name": "Fukushima Meltdown",
+      "htmlFile": "section-fukushima.html",
+      "jsFile": "section-fukushima.js",
+      "moduleName": "SectionFukushima",
+      "highlightCountry": "Japan",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Fukushima Data...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "risk-thermometer",
+      "name": "Risk Thermometer",
+      "htmlFile": "section-risk-thermometer.html",
+      "jsFile": "section-risk-thermometer.js",
+      "moduleName": "SectionRiskThermometer",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Measuring Safety Data...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "nuclear-waste",
+      "name": "Radioactive Ocean Dumping",
+      "htmlFile": "section-nuclear-waste.html",
+      "jsFile": "section-nuclear-waste.js",
+      "moduleName": "SectionNuclearWaste",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Nuclear & Marine Waste Data...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "jobs-economy",
+      "name": "Economic Powerhouse",
+      "htmlFile": "section-jobs-economy.html",
+      "jsFile": "section-jobs-economy.js",
+      "moduleName": "SectionJobsEconomy",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Economic Data...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "bloodrose",
+      "name": "The Many Deaths",
+      "htmlFile": "section-bloodrose.html",
+      "jsFile": "section-bloodrose.js",
+      "moduleName": "SectionBloodrose",
+      "highlightCountry": "Japan",
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Deaths...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "cost",
+      "name": "Global Nuclear Funding",
+      "htmlFile": "section-cost.html",
+      "jsFile": "section-cost.js",
+      "moduleName": "SectionCost",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Cost Analysis...",
+      "themeColor": "var(--for-green)"
+    },
+    {
+      "id": "proliferation",
+      "name": "The Spreading Shadow",
+      "htmlFile": "section-proliferation.html",
+      "jsFile": "section-proliferation.js",
+      "moduleName": "SectionProliferation",
+      "highlightCountry": null,
+      "managesOwnHighlights": true,
+      "loadingMessage": "Loading Proliferation Timeline...",
+      "themeColor": "var(--against-red)"
+    },
+    {
+      "id": "conditions",
+      "name": "Terms and Conditions",
+      "htmlFile": "sections-conditions.html",
+      "jsFile": "section-conditions.js",
+      "moduleName": "SectionConditions",
+      "highlightCountry": null,
+      "managesOwnHighlights": false,
+      "loadingMessage": "Loading Energy Contract...",
+      "themeColor": "#666"
+    }
+  ]
+}

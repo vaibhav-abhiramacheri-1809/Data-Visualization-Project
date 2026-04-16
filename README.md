@@ -1,2 +1,3 @@
-# Data-Visualization-Project
-An interactive scrollytelling web app that uses data-driven visualizations to explore the economics, safety, and public perception of nuclear energy.
+# Aditya-Jolly-Manan-Rohith-Vaibhav-Venkat
+
+**Keep browser zoom at 70-80 percent for best experience**
